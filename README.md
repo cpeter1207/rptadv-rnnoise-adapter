@@ -44,3 +44,6 @@ pkg-config metadata. The full public contract is documented in
 [`include/rptadv_rnnoise_adapter/rptadv_rnnoise_adapter.h`](include/rptadv_rnnoise_adapter/rptadv_rnnoise_adapter.h).
 `make docs` also checks every documented production Rust declaration and
 publishes its complete implementation context through Doxygen.
+
+The adapter is licensed under GPL-2.0-or-later. The dynamically linked
+RNNoise library and its separate Debian packages retain their BSD license.
