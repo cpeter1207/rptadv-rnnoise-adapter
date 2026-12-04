@@ -15,7 +15,7 @@ PYTHON ?= python3
 
 PACKAGE := rptadv-rnnoise-adapter
 CRATE := rptadv_rnnoise_adapter
-PACKAGE_VERSION ?= 0.1.0-alpha.2
+PACKAGE_VERSION ?= 0.1.0-alpha.3
 SOVERSION := 1
 PREFIX ?= /usr/local
 DESTDIR ?=

@@ -1,3 +1,9 @@
+rnnoise (0.2-2) unstable; urgency=medium
+
+  * Ship the original upstream BSD notices in both binary packages.
+
+ -- Chris Peterson <cpeter1207@users.noreply.github.com>  Fri, 04 Dec 2026 14:02:42 +0000
+
 rnnoise (0.2-1) unstable; urgency=medium
 
   * Package upstream RNNoise 0.2 for USBRadioPlus.

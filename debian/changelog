@@ -1,3 +1,11 @@
+rptadv-rnnoise-adapter (0.1.0~alpha3-1) unstable; urgency=medium
+
+  * License the adapter under GPL-2.0-or-later.
+  * Include the upstream BSD notices in the bundled RNNoise packages.
+  * Notify the SD image workflow when release packages are published.
+
+ -- Chris Peterson <cpeter1207@users.noreply.github.com>  Fri, 04 Dec 2026 13:48:01 +0000
+
 rptadv-rnnoise-adapter (0.1.0~alpha2-1) unstable; urgency=medium
 
   * Release 0.1.0-alpha.2.
